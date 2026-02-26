@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Simple Blog</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { 
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+      .container { 
+        max-width: 900px; 
+        width: 100%;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        padding: 50px;
+        text-align: center;
+      }
+      h1 { 
+        color: #333; 
+        margin-bottom: 10px;
+        font-size: 2.5em;
+      }
+      .subtitle { 
+        color: #666; 
+        margin-bottom: 40px;
+        font-size: 1.1em;
+      }
+      .actions { 
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        margin-bottom: 30px;
+      }
+      .action-card { 
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 40px 30px;
+        border-radius: 10px;
+        text-decoration: none;
+        transition: transform 0.3s, box-shadow 0.3s;
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+      }
+      .action-card:hover { 
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(102, 126, 234, 0.5);
+      }
+      .action-card.view { 
+        background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+        box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+      }
+      .action-card.view:hover { 
+        box-shadow: 0 10px 25px rgba(76, 175, 80, 0.5);
+      }
+      .action-card.add { 
+        background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+        box-shadow: 0 5px 15px rgba(33, 150, 243, 0.3);
+      }
+      .action-card.add:hover { 
+        box-shadow: 0 10px 25px rgba(33, 150, 243, 0.5);
+      }
+      .action-card.delete { 
+        background: linear-gradient(135deg, #f44336 0%, #da190b 100%);
+        box-shadow: 0 5px 15px rgba(244, 67, 54, 0.3);
+      }
+      .action-card.delete:hover { 
+        box-shadow: 0 10px 25px rgba(244, 67, 54, 0.5);
+      }
+      .action-icon { 
+        font-size: 3em;
+        margin-bottom: 15px;
+      }
+      .action-title { 
+        font-size: 1.5em;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+      .action-desc { 
+        font-size: 0.95em;
+        opacity: 0.9;
+      }
+      .features { 
+        background: #f5f5f5;
+        padding: 30px;
+        border-radius: 8px;
+        text-align: left;
+        margin-top: 40px;
+      }
+      .features h2 { 
+        color: #333;
+        margin-bottom: 15px;
+        text-align: center;
+      }
+      .feature-list { 
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+      }
+      .feature-item { 
+        color: #555;
+        padding: 10px;
+        border-left: 4px solid #667eea;
+        padding-left: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>📝 Simple Blog</h1>
+      <p class="subtitle">Manage your blog posts easily</p>
+      
+      <div class="actions">
+        <a href="/posts" class="action-card view">
+          <div class="action-icon">👁️</div>
+          <div class="action-title">View Posts</div>
+          <div class="action-desc">See all your published blog posts</div>
+        </a>
+        
+        <a href="/posts/new" class="action-card add">
+          <div class="action-icon">➕</div>
+          <div class="action-title">Add New Post</div>
+          <div class="action-desc">Create a new blog post</div>
+        </a>
+        
+        <a href="/posts" class="action-card delete">
+          <div class="action-icon">🗑️</div>
+          <div class="action-title">Delete Post</div>
+          <div class="action-desc">Remove posts from your blog</div>
+        </a>
+      </div>
+      
+      <div class="features">
+        <h2>✨ Features</h2>
+        <div class="feature-list">
+          <div class="feature-item">✅ Create posts easily</div>
+          <div class="feature-item">📊 View all posts</div>
+          <div class="feature-item">🗑️ Delete unwanted posts</div>
+          <div class="feature-item">📅 Auto timestamp</div>
+          <div class="feature-item">🎨 Clean interface</div>
+          <div class="feature-item">⚡ Fast performance</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
